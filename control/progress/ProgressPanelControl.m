@@ -1,6 +1,6 @@
 #import "ProgressPanelControl.h"
 
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "LogManager.h"
 
 extern NSString  *NumFoldersProcessedKey;

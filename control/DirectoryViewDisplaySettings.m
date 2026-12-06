@@ -1,7 +1,7 @@
 #import "DirectoryViewDisplaySettings.h"
 
 #import "TreeDrawerBaseSettings.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 @implementation DirectoryViewDisplaySettings
 

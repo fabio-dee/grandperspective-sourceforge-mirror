@@ -1,7 +1,7 @@
 #import "FileItem.h"
 
 #import "DirectoryItem.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 
 NSString*  FileSizeUnitSystemBase2 = @"base-2";

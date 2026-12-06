@@ -7,7 +7,7 @@
 @class FiltersWindowControl;
 @class UniformTypeRankingWindowControl;
 @class FilterSelectionPanelControl;
-@class PreferencesPanelControl;
+@class SettingsPanelControl;
 @class StartWindowControl;
 @class ExportAsTextDialogControl;
 
@@ -21,7 +21,7 @@
   VisibleAsynchronousTaskManager  *xmlReadTaskManager;
 
   StartWindowControl  *startWindowControl;
-  PreferencesPanelControl  *preferencesPanelControl;
+  SettingsPanelControl  *settingsPanelControl;
   FilterSelectionPanelControl  *filterSelectionPanelControl;
   FiltersWindowControl  *filtersWindowControl;
   UniformTypeRankingWindowControl  *uniformTypeWindowControl;

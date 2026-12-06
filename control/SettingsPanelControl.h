@@ -40,7 +40,7 @@ extern NSString  *UnlimitedDisplayFocusValue;
 
 @class FilterPopUpControl;
 
-@interface PreferencesPanelControl : NSWindowController {
+@interface SettingsPanelControl : NSWindowController {
 
   IBOutlet NSPopUpButton  *fileDeletionPopUp;
   IBOutlet NSButton  *fileDeletionConfirmationCheckBox;

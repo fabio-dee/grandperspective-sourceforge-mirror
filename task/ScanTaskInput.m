@@ -1,6 +1,6 @@
 #import "ScanTaskInput.h"
 
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "DirectoryItem.h"
 
 

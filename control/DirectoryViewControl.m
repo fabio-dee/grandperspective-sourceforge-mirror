@@ -13,7 +13,7 @@
 #import "DirectoryViewControlSettings.h"
 #import "DirectoryViewDisplaySettings.h"
 #import "ControlPanelControl.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "MainMenuControl.h"
 
 #import "TreeDrawerSettings.h"
@@ -906,11 +906,11 @@ NSString  *ViewWillCloseEvent = @"viewWillClose";
       [fileDeletionTargets isEqualToString: OnlyDeleteFiles] ||
       [fileDeletionTargets isEqualToString: DeleteFilesAndFolders]
     ) &&
-    [PreferencesPanelControl appHasDeletePermission]
+    [SettingsPanelControl appHasDeletePermission]
   );
   canDeleteFolders = (
     [fileDeletionTargets isEqualToString: DeleteFilesAndFolders] &&
-    [PreferencesPanelControl appHasDeletePermission]
+    [SettingsPanelControl appHasDeletePermission]
   );
   confirmFileDeletion = [[userDefaults objectForKey: ConfirmFileDeletionKey] boolValue];
   confirmFolderDeletion = [[userDefaults objectForKey: ConfirmFolderDeletionKey] boolValue];

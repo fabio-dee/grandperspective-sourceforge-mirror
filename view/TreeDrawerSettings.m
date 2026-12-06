@@ -3,7 +3,7 @@
 #import "TreeDrawerSettings.h"
 
 #import "StatelessFileItemMapping.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 
 @interface TreeDrawerSettings (PrivateMethods)

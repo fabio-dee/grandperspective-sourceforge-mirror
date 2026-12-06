@@ -12,7 +12,7 @@
 #import "DirectoryViewDisplaySettings.h"
 #import "ControlPanelControl.h"
 #import "SaveImageDialogControl.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "FiltersWindowControl.h"
 #import "UniformTypeRankingWindowControl.h"
 #import "FilterSelectionPanelControl.h"
@@ -319,7 +319,7 @@ static dispatch_once_t  singletonOnceToken;
       [[VisibleAsynchronousTaskManager alloc] initWithProgressPanel: xmlReadProgressPanelControl];
     
     // Lazily load the optional panels and windows
-    preferencesPanelControl = nil;
+    settingsPanelControl = nil;
     filterSelectionPanelControl = nil;
     filtersWindowControl = nil;
     uniformTypeWindowControl = nil;
@@ -382,7 +382,7 @@ static dispatch_once_t  singletonOnceToken;
 
   [exportAsTextDialogControl release];
   [startWindowControl release];
-  [preferencesPanelControl release];
+  [settingsPanelControl release];
   [filterSelectionPanelControl release];
   [filtersWindowControl release];
   [uniformTypeWindowControl release];
@@ -808,14 +808,14 @@ static dispatch_once_t  singletonOnceToken;
 }
 
 - (IBAction) editPreferences:(id)sender {
-  if (preferencesPanelControl == nil) {
+  if (settingsPanelControl == nil) {
     // Lazily create the panel
-    preferencesPanelControl = [[PreferencesPanelControl alloc] init];
+    settingsPanelControl = [[SettingsPanelControl alloc] init];
     
-    [preferencesPanelControl.window center];
+    [settingsPanelControl.window center];
   }
 
-  [preferencesPanelControl.window makeKeyAndOrderFront: self];
+  [settingsPanelControl.window makeKeyAndOrderFront: self];
 }
 
 - (IBAction) editFilters:(id)sender {

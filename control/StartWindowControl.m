@@ -4,7 +4,7 @@
 #import "RecentDocumentTableCellView.h"
 #import "LocalizableStrings.h"
 #import "ControlConstants.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "LogManager.h"
 
 NSString*  TaglineTable = @"Taglines";

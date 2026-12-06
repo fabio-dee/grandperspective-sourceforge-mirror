@@ -1,6 +1,6 @@
 #import "Item.h"
 
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 @implementation Item
 

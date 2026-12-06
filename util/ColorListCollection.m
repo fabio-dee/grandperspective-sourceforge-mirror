@@ -1,6 +1,6 @@
 #import "ColorListCollection.h"
 
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "LogManager.h"
 
 NSString* fallbackColorListKey = @"Fallback";

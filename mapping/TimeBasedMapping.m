@@ -4,7 +4,7 @@
 #import "DirectoryItem.h"
 #import "PlainFileItem.h"
 
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "TreeWriter.h"
 #import "LogManager.h"
 

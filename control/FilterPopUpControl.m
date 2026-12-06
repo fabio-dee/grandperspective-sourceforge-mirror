@@ -4,7 +4,7 @@
 #import "UniqueTagsTransformer.h"
 #import "NotifyingDictionary.h"
 
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 
 NSString  *SelectedFilterRenamed = @"selectedFilterRenamed";

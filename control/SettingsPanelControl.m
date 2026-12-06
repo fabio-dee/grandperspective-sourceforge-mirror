@@ -1,4 +1,4 @@
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 #import "DirectoryViewControl.h"
 #import "MainMenuControl.h"
@@ -59,7 +59,7 @@ NSString  *SuppressFdaSuccessKey = @"suppressFdaSuccess";
 
 NSString  *UnlimitedDisplayFocusValue = @"unlimited";
 
-@interface PreferencesPanelControl (PrivateMethods)
+@interface SettingsPanelControl (PrivateMethods)
 
 + (BOOL) doesAppHaveFileDeletePermission;
 
@@ -74,14 +74,14 @@ NSString  *UnlimitedDisplayFocusValue = @"unlimited";
 
 @end
 
-@implementation PreferencesPanelControl
+@implementation SettingsPanelControl
 
 static BOOL appHasDeletePermission;
 
 // Thread-safe initialisation
 + (void)initialize {
   // TODO: Re-enable once this works again.
-  appHasDeletePermission = YES; // [PreferencesPanelControl doesAppHaveFileDeletePermission];
+  appHasDeletePermission = YES; // [SettingsPanelControl doesAppHaveFileDeletePermission];
 }
 
 + (BOOL) appHasDeletePermission {
@@ -106,7 +106,7 @@ static BOOL appHasDeletePermission;
 
 
 - (NSString *)windowNibName {
-  return @"PreferencesPanel";
+  return @"SettingsPanel";
 }
 
 - (void) windowDidLoad {
@@ -229,10 +229,10 @@ static BOOL appHasDeletePermission;
   }
 }
 
-@end // @implementation PreferencesPanelControl
+@end // @implementation SettingsPanelControl
 
 
-@implementation PreferencesPanelControl (PrivateMethods)
+@implementation SettingsPanelControl (PrivateMethods)
 
 - (void) setupPopUp:(NSPopUpButton *)popUp
                 key:(NSString *)key
@@ -350,4 +350,4 @@ static BOOL appHasDeletePermission;
   return canDelete;
 }
 
-@end // @implementation PreferencesPanelControl (PrivateMethods)
+@end // @implementation SettingsPanelControl (PrivateMethods)

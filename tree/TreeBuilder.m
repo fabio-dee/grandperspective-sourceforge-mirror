@@ -20,7 +20,7 @@
 #import "ScanProgressTracker.h"
 #import "UniformType.h"
 #import "UniformTypeInventory.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 
 NSString  *LogicalFileSizeName = @"logical";

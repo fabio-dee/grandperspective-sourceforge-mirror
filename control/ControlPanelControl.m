@@ -31,7 +31,7 @@
 #import "DirectoryViewDisplaySettings.h"
 #import "FilterPopUpControl.h"
 #import "MainMenuControl.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 NSString  *CommentsChangedEvent = @"commentsChanged";
 NSString  *DisplaySettingsChangedEvent = @"displaySettingsChanged";

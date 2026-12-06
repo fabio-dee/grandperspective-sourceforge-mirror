@@ -1,7 +1,7 @@
 #import "ProgressTracker.h"
 
 #import "DirectoryItem.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "LogManager.h"
 
 NSString  *NumFoldersProcessedKey = @"numFoldersProcessed";

@@ -1,6 +1,6 @@
 #import "TreeDrawerBaseSettings.h"
 
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 
 const unsigned MIN_DISPLAY_DEPTH_LIMIT = 1;
 const unsigned MAX_DISPLAY_DEPTH_LIMIT = 8;

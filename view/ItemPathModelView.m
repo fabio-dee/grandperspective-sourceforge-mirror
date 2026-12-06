@@ -4,7 +4,7 @@
 #import "ItemPathModel.h"
 #import "ItemPathBuilder.h"
 #import "ItemLocator.h"
-#import "PreferencesPanelControl.h"
+#import "SettingsPanelControl.h"
 #import "TreeDrawerBaseSettings.h"
 
 #import "LogManager.h"
