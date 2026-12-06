@@ -282,12 +282,12 @@
                                 </popUpButton>
                                 <popUpButton verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="isv-0g-Zc5" userLabel="No Views Behaviour Pop Up">
                                     <rect key="frame" x="144" y="16" width="200" height="25"/>
-                                    <popUpButtonCell key="cell" type="push" title="Terminate application" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="Rrr-CG-7lo" id="uQu-HI-31i">
+                                    <popUpButtonCell key="cell" type="push" title="Quit application" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="Rrr-CG-7lo" id="uQu-HI-31i">
                                         <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
                                         <font key="font" metaFont="menu"/>
                                         <menu key="menu" id="USA-od-F2s">
                                             <items>
-                                                <menuItem title="Terminate application" state="on" id="Rrr-CG-7lo"/>
+                                                <menuItem title="Quit application" state="on" id="Rrr-CG-7lo"/>
                                             </items>
                                         </menu>
                                     </popUpButtonCell>

@@ -55,7 +55,7 @@
 /* Class = "NSTextFieldCell"; title = "After closing last view:"; ObjectID = "KFu-2k-t7Z"; */
 "KFu-2k-t7Z.title" = "Tras cerrar la última vista:";
 
-/* Class = "NSMenuItem"; title = "Terminate application"; ObjectID = "Rrr-CG-7lo"; */
+/* Class = "NSMenuItem"; title = "Quit application"; ObjectID = "Rrr-CG-7lo"; */
 "Rrr-CG-7lo.title" = "Terminar la aplicación";
 
 /* Class = "NSTextFieldCell"; title = "Display focus:"; ObjectID = "tci-ro-rrH"; */
