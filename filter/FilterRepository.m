@@ -17,7 +17,7 @@ NSString  *NoneFilter = @"None";
 
 @interface FilterRepository (PrivateMethods)
 
-/* Add filters as extracted from a property or user preferences file to the given dictionary.
+/* Add filters as extracted from a property or user settings file to the given dictionary.
  */
 - (void) addStoredFilters:(NSDictionary *)storedFilters
             toLiveFilters:(NSMutableDictionary *)liveFilters;
@@ -49,7 +49,7 @@ NSString  *NoneFilter = @"None";
              toLiveFilters: initialFilterDictionary];
     applicationProvidedFilters = [[NSDictionary alloc] initWithDictionary: initialFilterDictionary];
 
-    // Load additional user-created tests from preferences.
+    // Load additional user-created tests from settings.
     [self addStoredFilters: [NSUserDefaults.standardUserDefaults dictionaryForKey: UserFiltersKey]
              toLiveFilters: initialFilterDictionary];
 

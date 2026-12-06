@@ -36,8 +36,8 @@ NSString  *DefaultFilterKey_Deprecated = @"defaultFilter";
 // Can be set from the FDA warning sheets and panels
 NSString  *SuppressFdaWarningsKey = @"suppressFdaWarnings";
 
-/* Note: The preferences below cannot currently be changed from the preferences panel; they are set
- * by the application defaults and can be changed by manually editing the user preferences file.
+/* Note: The settings below cannot currently be changed from the settings panel; they are set
+ * by the application defaults and can be changed by manually editing the user settings file.
  */
 NSString  *DefaultRescanActionKey = @"defaultRescanAction";
 NSString  *ConfirmFolderDeletionKey = @"confirmFolderDeletion";
@@ -240,7 +240,7 @@ static BOOL appHasDeletePermission;
   UniqueTagsTransformer  *tagMaker = UniqueTagsTransformer.defaultUniqueTagsTransformer;
   NSUserDefaults  *userDefaults = NSUserDefaults.standardUserDefaults;
   
-  // Associate the pop-up with its key in the preferences by their tag.
+  // Associate the pop-up with its key in the settings by their tag.
   popUp.tag = [[tagMaker transformedValue: key] intValue];
 
   // Initialise the pop-up with its (localized) content

@@ -19,7 +19,7 @@
 
 - (NSString *)descriptionWithSubject:(NSString *)subject;
 
-// Used for storing object to preferences.
+// Used for storing object to settings.
 - (NSDictionary *)dictionaryForObject;
 
 @end

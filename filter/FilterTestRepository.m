@@ -46,7 +46,7 @@ NSString  *AppTestsKey = @"GPDefaultFilterTests";
                            toLiveTests: initialTestDictionary];
     applicationProvidedTests = [[NSDictionary alloc] initWithDictionary: initialTestDictionary];
 
-    // Load additional user-created tests from preferences.
+    // Load additional user-created tests from settings.
     NSUserDefaults  *userDefaults = NSUserDefaults.standardUserDefaults;
     [self addStoredTestsFromDictionary: [userDefaults dictionaryForKey: UserTestsKey]
                            toLiveTests: initialTestDictionary];

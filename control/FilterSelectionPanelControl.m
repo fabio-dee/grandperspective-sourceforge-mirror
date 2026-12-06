@@ -77,7 +77,7 @@
 
   if ([name isEqualToString: NoneFilter]) {
     // User selected "no filter". This can be useful if the user has configured a scan filter in the
-    // preferences and wants to scan without this filter without changing the preferences.
+    // settings and wants to scan without this filter without changing the settings.
     return nil;
   }
 

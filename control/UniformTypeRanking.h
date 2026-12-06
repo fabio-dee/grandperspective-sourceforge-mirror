@@ -6,7 +6,7 @@
  */
 extern NSString  *UniformTypeRankingChangedEvent;
 
-/* The key that is used to store the ranking in the user preferences.
+/* The key that is used to store the ranking in the user settings.
  */
 extern NSString  *UniformTypesRankingKey;
 
@@ -22,7 +22,7 @@ extern NSString  *UniformTypesRankingKey;
 
 @property (class, nonatomic, readonly) UniformTypeRanking *defaultUniformTypeRanking;
 
-/* Loads the ranking from the user preferences. It adds new types to the type inventory as needed.
+/* Loads the ranking from the user settings. It adds new types to the type inventory as needed.
  * This method should therefore not be invoked while another thread may also be using/modifying the
  * inventory.
  */

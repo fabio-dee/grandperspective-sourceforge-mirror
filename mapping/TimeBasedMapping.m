@@ -109,7 +109,7 @@ const int  minTimeDelta = 60;
     os_log(logger, "Minimum time is in the future.");
   }
   
-  // Check if the preferences override the minimum.
+  // Check if the settings override the minimum.
   NSUserDefaults  *userDefaults = NSUserDefaults.standardUserDefaults;
   NSString  *minTimeBoundString = [userDefaults stringForKey: MinimumTimeBoundForColorMappingKey];
   CFAbsoluteTime minTimeBound;
@@ -135,7 +135,7 @@ const int  minTimeDelta = 60;
            MinimumTimeBoundForColorMappingKey);
   } else if (minTime < minTimeBound) {
     minTime = minTimeBound;
-    os_log_info(logger, "Basing minTime on value specified in preferences.");
+    os_log_info(logger, "Basing minTime on value specified in settings.");
   }
 
   os_log_info(logger, "minTime=%@, maxTime=%@",

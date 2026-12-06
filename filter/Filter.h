@@ -63,7 +63,7 @@
                                       unboundTests:(NSMutableArray *)unboundTests;
 
 /* Returns a dictionary that represents the object. It can be used for storing the object to
- * preferences.
+ * settings.
  */
 - (NSDictionary *)dictionaryForObject;
 

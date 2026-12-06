@@ -666,7 +666,7 @@ NSString  *ViewWillCloseEvent = @"viewWillClose";
           // Can only delete actual files.
           && selectedFile.isPhysical
 
-          // Can this type of item be deleted (according to the preferences)?
+          // Can this type of item be deleted (according to the settings)?
           && ((canDeleteFiles && !selectedFile.isDirectory)
               || (canDeleteFolders && selectedFile.isDirectory))
 

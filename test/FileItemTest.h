@@ -21,14 +21,14 @@ typedef NS_ENUM(SInt8, TestResult) {
 
 - (instancetype) init NS_DESIGNATED_INITIALIZER;
 
-/* Initialiser when restoring object from preferences. It is meant to be subclassed and should not
+/* Initialiser when restoring object from settings. It is meant to be subclassed and should not
  * be invoked directly.
  */
 - (instancetype) initWithPropertiesFromDictionary:(NSDictionary *)dict NS_DESIGNATED_INITIALIZER;
 
 + (FileItemTest *)fileItemTestFromDictionary:(NSDictionary *)dict;
 
-/* Returns a dictionary that represents the test. It can be used for storing object to preferences.
+/* Returns a dictionary that represents the test. It can be used for storing object to settings.
  */
 - (NSDictionary *)dictionaryForObject;
 
@@ -56,7 +56,7 @@ typedef NS_ENUM(SInt8, TestResult) {
 
 @interface FileItemTest (ProtectedMethods)
 
-/* Helper method for storing object to preferences. It is meant overridden by subclasses and should
+/* Helper method for storing object to settings. It is meant overridden by subclasses and should
  * not be called directly.
  */
 - (void) addPropertiesToDictionary:(NSMutableDictionary *)dict;

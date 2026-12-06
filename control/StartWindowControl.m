@@ -360,7 +360,7 @@ NSString*  checkFdaPermissionsPath = @"~/Library/Safari";
   NSAlert *alert = [[[NSAlert alloc] init] autorelease];
 
   // Options: Fix it, or Continue anyway
-  [alert addButtonWithTitle: NSLocalizedString(@"Edit System Preferences", @"FDA warning alert")];
+  [alert addButtonWithTitle: NSLocalizedString(@"Edit System Settings", @"FDA warning alert")];
   [alert addButtonWithTitle: CONTINUE_BUTTON_TITLE];
 
   alert.messageText = NSLocalizedString
@@ -368,7 +368,7 @@ NSString*  checkFdaPermissionsPath = @"~/Library/Safari";
     @"FDA warning alert");
 
   alert.informativeText = NSLocalizedString
-    (@"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Preferences.",
+    (@"This may limit the disk content it can see. To remedy this, you can grant the permissions via the System Settings.",
      @"FDA warning alert");
 
   alert.showsSuppressionButton = YES;
