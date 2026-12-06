@@ -62,7 +62,7 @@
 "111.title" = "GrandPerspective Help";
 
 /* Class = "NSMenuItem"; title = "Settings…"; ObjectID = "129"; */
-"129.title" = "Voorkeuren...";
+"129.title" = "Instellingen…";
 
 /* Class = "NSMenuItem"; title = "Hide GrandPerspective"; ObjectID = "134"; */
 "134.title" = "Verberg GrandPerspective";
